@@ -1,0 +1,12 @@
+.git
+.gitignore
+.env
+.env.infinityfree
+vendor/
+writable/logs/*
+writable/cache/*
+writable/session/*
+writable/debugbar/*
+docker-compose.yml
+Dockerfile
+README.md
